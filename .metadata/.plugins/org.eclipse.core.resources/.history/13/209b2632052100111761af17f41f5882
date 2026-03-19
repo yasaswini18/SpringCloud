@@ -1,0 +1,13 @@
+package com.educommerce.config_server_educomemrce;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ConfigServerEducomemrceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ConfigServerEducomemrceApplication.class, args);
+	}
+
+}

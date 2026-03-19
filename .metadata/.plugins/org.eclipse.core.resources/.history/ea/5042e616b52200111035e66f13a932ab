@@ -1,0 +1,50 @@
+package com.educommerce.student_service_educommerce.service;
+
+import org.modelmapper.ModelMapper;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Service;
+
+import com.educommerce.student_service_educommerce.dto.AuthResponse;
+import com.educommerce.student_service_educommerce.dto.LoginRequestDto;
+import com.educommerce.student_service_educommerce.dto.RegisterRequestDto;
+import com.educommerce.student_service_educommerce.entity.Role;
+import com.educommerce.student_service_educommerce.entity.Student;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class AuthService {
+	
+	private final StudentRepository repo;
+	private final PasswordEncoder passwordEncoder;
+	private final JwtUtil jwtUtil;
+	private final ModelMapper modelMapper;
+	
+	public String register(RegisterRequestDto request) {
+		Student student = modelMapper.map(request, Student.class);
+		student.setPassword(passwordEncoder.encode(request.getPassword()));
+		student.setRole(Role.valueOf(request.getRole().toUpperCase()));
+		
+		if(repo.findByEmail(request.getEmail()).isPresent()) {
+			throw new RuntimeException("Email already registered");
+		}
+		
+		repo.save(student);
+		
+		return "User registered successfully";
+	}
+	
+	public AuthResponse login(LoginRequestDto request) {
+		
+		Student student = repo.findByEmail(request.getEmail())
+				.orElseThrow(() -> new RuntimeException("Student not found"));
+		
+		if(!passwordEncoder.matches(request.getPassword(), student.getPassword())) {
+			throw new RuntimeException("Invalid credentials");
+		}
+		
+		String token = jwtUtil.generateToken(student.getName(), student.getRole().name());
+		return new AuthResponse(token, student.getName(), student.getRole().name());
+	}
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.springframework.stereotype.Controller"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.RequestMapping"/>
+    <fullyQualifiedTypeName name="org.springframework.beans.factory.annotation.Value"/>
+    <fullyQualifiedTypeName name="org.springframework.context.annotation.Configuration"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.client.loadbalancer.LoadBalanced"/>
+    <fullyQualifiedTypeName name="org.springframework.context.annotation.Bean"/>
+    <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.RestController"/>
+    <fullyQualifiedTypeName name="org.springframework.web.client.RestTemplate"/>
+    <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.GetMapping"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.openfeign.FeignClient"/>
+    <fullyQualifiedTypeName name="com.doctorService.client.UserClient"/>
+    <fullyQualifiedTypeName name="io.github.resilience4j.circuitbreaker.annotation.CircuitBreaker"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.config.server.EnableConfigServer"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.netflix.eureka.server.EnableEurekaServer"/>
+    <fullyQualifiedTypeName name="org.springframework.cloud.client.discovery.EnableDiscoveryClient"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.entity.Role"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.entity.Student"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.entity.Enrollment"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.entity.Course"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.repository.EnrollmentRepository"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.repository.CourseRepository"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.repository.StudentRepository"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.security.JwtAuthFilter"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.security.JwtUtil"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.service.AuthService"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.RegisterRequestDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.AuthResponse"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.LoginRequestDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.service.CourseService"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.CourseRequestDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.service.EnrollmentService"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.EnrollmentResponseDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.EnrollmentRequestDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.CourseResponseDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.service.StudentService"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.StudentResponseDto"/>
+    <fullyQualifiedTypeName name="com.educommerce.student_service_educommerce.dto.StudentRequestDto"/>
+</qualifiedTypeNameHistroy>

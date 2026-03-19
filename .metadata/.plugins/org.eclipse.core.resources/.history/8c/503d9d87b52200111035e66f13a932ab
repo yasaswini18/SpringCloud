@@ -1,0 +1,5 @@
+package com.educommerce.student_service_educommerce.config;
+
+public class SwaggerConfig {
+
+}

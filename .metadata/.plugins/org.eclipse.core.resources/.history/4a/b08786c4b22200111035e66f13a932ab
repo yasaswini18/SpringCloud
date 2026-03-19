@@ -1,0 +1,5 @@
+package com.educommerce.student_service_educommerce.dto;
+
+public class CourseRequestDto {
+
+}

@@ -1,0 +1,13 @@
+package com.educommerce.student_service_educommerce;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class StudentServiceEducommerceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(StudentServiceEducommerceApplication.class, args);
+	}
+
+}

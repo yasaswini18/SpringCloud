@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce\student-service-educommerce"/>
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce"/>
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce\config-server-educomemrce"/>
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce\config-server-educommerce"/>
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce\config-server"/>
+			<item value="C:\Users\YASASWINI\eclipse-workspace\ADVANCED_JAVA\WeeklyAssessments\Week5\EduCommerce\AttendenceService"/>
+			<item value="D:\SpringCloud\microServicesApplicationDemo"/>
+			<item value="D:\SpringCloud\config-server"/>
+			<item value="D:\SpringCloud\apiGateway"/>
+			<item value="D:\SpringCloud\doctorService"/>
+			<item value="D:\SpringCloud\userService"/>
+			<item value="D:\SpringCloud\serviceRegistry"/>
+			<item value="D:\SpringCloud\paymentService"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

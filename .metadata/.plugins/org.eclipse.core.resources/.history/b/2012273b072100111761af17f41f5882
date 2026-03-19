@@ -1,0 +1,13 @@
+package com.educommerce.service_registry_educommerce;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ServiceRegistryEducommerceApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ServiceRegistryEducommerceApplication.class, args);
+	}
+
+}
